@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Phương Sinh | Portfolio</title>
+    <style>
+        :root {
+            --bg-deep: #0a192f;
+            --bg-card: #112240;
+            --blue-light: #64ffda;
+            --text-silver: #ccd6f6;
+            --text-gray: #8892b0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-silver);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Thanh Menu */
+        header {
+            background: rgba(10, 25, 47, 0.9);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 90%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+        }
+
+        .logo { color: var(--blue-light); font-weight: bold; font-size: 1.2rem; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 0.9rem; }
+        nav a:hover { color: var(--blue-light); }
+
+        /* Banner chính */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(rgba(10, 25, 47, 0.7), rgba(10, 25, 47, 0.7)), 
+                        url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1000'); /* Thay ảnh nền trường học/công nghệ */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero h1 { font-size: 3rem; color: var(--blue-light); margin: 0; }
+
+        /* Container chung */
+        .container { max-width: 1000px; margin: 40px auto; padding: 20px; }
+
+        /* Các mục nội dung */
+        .section-box {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background: var(--bg-card);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        /* Đảo chiều ảnh cho các mục chẵn */
+        .reverse { flex-direction: row-reverse; }
+
+        .content-text { flex: 2; }
+        .content-img { flex: 1; text-align: center; }
+
+        .content-img img {
+            width: 100%;
+            max-width: 280px;
+            border-radius: 10px;
+            border: 2px solid var(--blue-light);
+            transition: 0.3s;
+        }
+
+        .content-img img:hover { transform: scale(1.05); }
+
+        h2 { color: var(--blue-light); border-bottom: 1px solid #233554; padding-bottom: 10px; }
+        b { color: var(--blue-light); }
+
+        /* Phần bình luận */
+        .comment-area {
+            background: var(--bg-card);
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0a192f;
+            border: 1px solid var(--blue-light);
+            color: white;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .btn {
+            background: transparent;
+            border: 1px solid var(--blue-light);
+            color: var(--blue-light);
+            padding: 10px 20px;
+            margin-top: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover { background: rgba(100, 255, 218, 0.1); }
+
+        .cmt-list { margin-top: 20px; border-top: 1px solid #233554; padding-top: 15px; }
+        .cmt-item { font-size: 0.9rem; margin-bottom: 10px; padding: 10px; background: rgba(255,255,255,0.05); border-radius: 5px; }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .section-box, .reverse { flex-direction: column; text-align: center; }
+            header { width: 100%; padding: 10px 0; justify-content: center; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">P.SINH - 11B4</div>
+    <nav>
+        <a href="#about">Giới thiệu</a>
+        <a href="#edu">Học vấn</a>
+        <a href="#projects">Dự án</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>NGUYỄN PHƯƠNG SINH</h1>
+    <p>Học sinh lớp 11B4 – THPT Tôn Đức Thắng</p>
+</section>
+
+<div class="container">
+
+    <section id="about" class="section-box">
+        <div class="content-text">
+            <h2>Tôi là ai?</h2>
+            <p>Tôi tên là <b>Nguyễn Phương Sinh</b>, hiện đang sinh sống tại thôn <b>Tân Quang, xã Tân Định, tỉnh Khánh Hòa</b>.</p>
+            <p>Là một học sinh năng động, tôi luôn nỗ lực rèn luyện để trở thành một phiên bản tốt hơn của chính mình mỗi ngày.</p>
+        </div>
+        <div class="content-img">
+            <img src="https://via.placeholder.com/300x400" alt="Ảnh Phương Sinh">
+        </div>
+    </section>
+
+    <section id="edu" class="section-box reverse">
+        <div class="content-text">
+            <h2>Học vấn</h2>
+            <p>Hiện tại, tôi đang học tập tại lớp <b>11B4 - Trường THPT Tôn Đức Thắng</b>.</p>
+            <p>Mục tiêu của tôi là hoàn thành tốt các môn học văn hóa và tham gia tích cực các hoạt động ngoại khóa tại trường.</p>
+        </div>
+        <div class="content-img">
+            <img src="https://via.placeholder.com/300x200" alt="Trường THPT Tôn Đức Thắng">
+        </div>
+    </section>
+
+    <section id="projects" class="section-box">
+        <div class="content-text">
+            <h2>Dự án & Trách nhiệm</h2>
+            <p><b>Phát triển nhà trường:</b> Tham gia vào các chiến dịch tình nguyện, giữ gìn vệ sinh và xây dựng văn hóa ứng xử văn minh trong trường học.</p>
+            <p><b>Trách nhiệm gia đình:</b> Luôn hỗ trợ ba mẹ các công việc tại nhà, nỗ lực học tập để gia đình luôn tự hào.</p>
+        </div>
+        <div class="content-img">
+            <img src="https://via.placeholder.com/300x200" alt="Hoạt động dự án">
+        </div>
+    </section>
+
+    <section id="contact" class="section-box reverse">
+        <div class="content-text">
+            <h2>Liên hệ</h2>
+            <p>📫 <b>Gmail:</b> phuongsinh@gmail.com</p>
+            <p>📞 <b>SĐT Bạn thân:</b> 09xx.xxx.xxx</p>
+            <p>📍 <b>Địa chỉ:</b> Tân Quang - Tân Định - Ninh Hòa.</p>
+        </div>
+        <div class="content-img">
+            <img src="https://via.placeholder.com/300x200" alt="Liên hệ">
+        </div>
+    </section>
+
+    <div class="comment-area">
+        <h2>Lời nhắn gửi</h2>
+        <textarea id="inpCmt" rows="3" placeholder="Viết bình luận cho Sinh..."></textarea>
+        <button class="btn" onclick="guiBinhLuan()">Gửi bình luận</button>
+        <div id="listCmt" class="cmt-list"></div>
+    </div>
+
+</div>
+
+<footer style="text-align: center; padding: 30px; color: var(--text-gray); font-size: 0.8rem;">
+    © 2026 Nguyễn Phương Sinh | THPT Tôn Đức Thắng
+</footer>
+
+<script>
+    function guiBinhLuan() {
+        const text = document.getElementById('inpCmt').value;
+        const list = document.getElementById('listCmt');
+        if(text.trim() === "") return;
+        
+        const item = document.createElement('div');
+        item.className = 'cmt-item';
+        item.innerHTML = `💬 ${text}`;
+        list.prepend(item);
+        document.getElementById('inpCmt').value = "";
+    }
+</script>
+
+</body>
+</html>
